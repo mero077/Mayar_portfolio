@@ -1,9 +1,4 @@
-/* =====================================================
-   EDIT THIS PART: your projects, skills and contact info
-   ===================================================== */
 
-// To add a project, copy one block below and change the text.
-// image: path to a picture, e.g. "images/my-app.jpg" (leave "" for a pastel placeholder)
 const projects = [
   {
     title: "Kyomi's Menu",
@@ -33,23 +28,18 @@ const projects = [
   },
 ];
 
-// Change the groups and items to match what you know.
 const skills = {
   "Languages": ["JavaScript", "Python", "Java", "HTML", "CSS"],
   "Frameworks": ["React", "Node.js","Tailwind CSS"],
   "Tools": ["Git", "GitHub", "VS Code", "Figma"],
 };
 
-// Your links. Email is just the address, the others are full URLs.
 const contact = {
   email: "mayaralalwan@gmail.com",
   x: "https://x.com/itssmayar?s=11",
   linkedin: "https://www.linkedin.com/in/mayar-alalwan",
 };
 
-/* =====================================================
-   Below this line builds the page. No need to edit it.
-   ===================================================== */
 
 const el = (tag, className, text) => {
   const node = document.createElement(tag);
